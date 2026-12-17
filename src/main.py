@@ -1,7 +1,7 @@
 """jigaz: vacuum fix."""
 import sys
 
-VERSION = "0.3.1"
+VERSION = "0.3.2"
 
 
 def run(argv):
@@ -17,3 +17,6 @@ if __name__ == "__main__":
 
 
 # step 1: internal refactor, no change to output
+
+
+# step 2: internal refactor, no change to output

@@ -1,7 +1,7 @@
 """jigaz: vacuum fix."""
 import sys
 
-VERSION = "0.3.0"
+VERSION = "0.3.1"
 
 
 def run(argv):
@@ -14,3 +14,6 @@ def run(argv):
 
 if __name__ == "__main__":
     raise SystemExit(run(sys.argv[1:]))
+
+
+# step 1: internal refactor, no change to output
